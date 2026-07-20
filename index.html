@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="sidebar">
+        <button class="new-chat-btn" id="newChatBtn">+ New Chat</button>
+
+        <div class="sidebar-section">
+            <div class="sidebar-label">Pinned</div>
+            <div class="chat-list" id="pinnedList"></div>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-label">Recent</div>
+            <div class="chat-list" id="recentList"></div>
+        </div>
+    </div>
+
+    <div class="chat-container">
+
+        <div class="header">
+            <h2>AI Chatbot</h2>
+        </div>
+
+        <div class="chat-box" id="chatBox"></div>
+
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Type your message...">
+            <button id="sendBtn">Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
